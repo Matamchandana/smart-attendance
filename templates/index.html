@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+    <title>Attendance Records</title>
+</head>
+<body>
+    <h1>Attendance</h1>
+    <a href="/export">Export CSV</a>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Datetime</th>
+            <th>Date</th>
+        </tr>
+        {% for r in records %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.student_name }}</td>
+            <td>{{ r.datetime }}</td>
+            <td>{{ r.date }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
